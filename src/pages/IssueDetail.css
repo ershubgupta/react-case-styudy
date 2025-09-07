@@ -1,0 +1,64 @@
+.detail-page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 16px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.back {
+  text-decoration: none;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #334155;
+}
+.detail-page h1 {
+  margin: 12px 0 6px;
+  color: #0f172a;
+}
+.meta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: #334155;
+}
+.desc {
+  margin: 12px 0;
+  color: #334155;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+.btn {
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.hint {
+  color: #64748b;
+  font-size: 12px;
+}
+.role {
+  margin-left: auto;
+  text-transform: capitalize;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e2e8f0;
+}
+.role.admin {
+  background: #22c55e33;
+}
+.role.contributor {
+  background: #f59e0b33;
+}
